@@ -1,4 +1,4 @@
 This is my first locally created file.
-I am learning Git and GitHub.
 This change is made from my Linux machine.
 Hope it is reflected in Github.
+how are you?
